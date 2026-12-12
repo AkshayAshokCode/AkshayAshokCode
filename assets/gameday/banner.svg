@@ -1,6 +1,6 @@
 <svg width="840" height="104" viewBox="0 0 840 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="gdTitle gdDesc">
   <title id="gdTitle">GameDay</title>
-  <desc id="gdDesc">GameDay organises your weekly game, so the group chat can go back to banter. Live on the web and Android, coming soon to iOS. Click to see the project.</desc>
+  <desc id="gdDesc">GameDay organises your weekly game, so the group chat can go back to banter. Live on the web, Android and iOS. Click to see the project.</desc>
   <defs>
     <radialGradient id="beam" cx="0.06" cy="0" r="0.6" gradientTransform="scale(1 8)">
       <stop offset="0" stop-color="#e8ff47" stop-opacity="0.2"/>
@@ -45,9 +45,9 @@
   <rect x="316" y="33" width="82" height="24" rx="12" fill="#111712" stroke="#2a3528"/>
   <circle cx="330" cy="45" r="3.5" fill="#e8ff47" class="live" style="animation-delay:0.4s"/>
   <text x="339" y="49" class="chip">Android</text>
-  <rect x="404" y="33" width="92" height="24" rx="12" fill="#111712" stroke="#2a3528"/>
-  <circle cx="418" cy="45" r="3.5" fill="none" stroke="#8f998c" stroke-width="1.4"/>
-  <text x="427" y="49" class="chip">iOS <tspan class="soon">· soon</tspan></text>
+  <rect x="404" y="33" width="56" height="24" rx="12" fill="#111712" stroke="#2a3528"/>
+  <circle cx="418" cy="45" r="3.5" fill="#e8ff47" class="live" style="animation-delay:0.8s"/>
+  <text x="427" y="49" class="chip">iOS</text>
   <text x="112" y="76" class="line">Organises your weekly game, so the group chat can go back to banter.</text>
 
   <!-- NeoPop-style button, like the one on the GameDay site -->
