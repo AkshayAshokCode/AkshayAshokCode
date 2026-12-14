@@ -5,6 +5,7 @@
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@AkshayAshokCode)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/AkshayAshokCode)
 [![Google Play](https://img.shields.io/badge/Google%20Play-01875F?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Akshay+Ashok)
+[![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/developer/id6835068775)
 [![Website](https://img.shields.io/badge/Website-121412?style=flat-square&logo=astro&logoColor=e4ff3a)](https://akshayashokcode.github.io)
 
 ---
