@@ -27,6 +27,7 @@
 | **[GameDay](https://akshayashokcode.github.io/gameday/)** | Organises your weekly game, so the group chat can go back to banter | [Try the demo](https://akshayashokcode.github.io/gameday/#try) · [Web](https://itsgameday.vercel.app) · [Google Play](https://play.google.com/store/apps/details?id=app.itsgameday.android) · [App Store](https://apps.apple.com/app/id6835068773) |
 | **[BackOnline](https://github.com/AkshayAshokCode/BackOnline)** | Get an alert the moment your internet is back | Android, Android TV, iPhone & Mac · [Google Play](https://play.google.com/store/apps/details?id=com.akshayAshokCode.backonline) · [App Store](https://apps.apple.com/app/id6843573468) |
 | **[DevFocus](https://github.com/AkshayAshokCode/DevFocus)** | Pomodoro timer inside your IDE | <!-- DEVFOCUS_DOWNLOADS_START -->**557+** downloads<!-- DEVFOCUS_DOWNLOADS_END --> · **18** IDEs on [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/30114-devfocus) |
+| **[QA agent](https://github.com/AkshayAshokCode/qa-agent)** | AI tester for web, Android and iOS apps, with bugs reported with evidence | Claude Code plugin · also Codex, Cursor, Gemini CLI, Copilot · [Install](https://github.com/AkshayAshokCode/qa-agent#install) |
 
 ---
 
