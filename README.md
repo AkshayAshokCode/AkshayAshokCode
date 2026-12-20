@@ -12,11 +12,9 @@
 
 ## Currently Building
 
-<a href="https://akshayashokcode.github.io/gameday/">
-  <img src="./assets/gameday/banner.svg" alt="GameDay — organises your weekly game, so the group chat can go back to banter. Web, Android and iOS. See GameDay →" width="100%"/>
+<a href="https://akshayashokcode.github.io/gameday/#try">
+  <img src="./assets/gameday/banner.svg" alt="GameDay — organises your weekly game, so the group chat can go back to banter. Web, Android and iOS. Try the demo →" width="100%"/>
 </a>
-
-<p align="center"><b><a href="https://akshayashokcode.github.io/gameday/#try">▶ Try the demo</a></b>: play a game week in 30 seconds, no install</p>
 
 ---
 
